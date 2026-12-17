@@ -2,6 +2,8 @@
 
 Software engineer and CS student at UC San Diego, into AI/ML, infra, and DevOps.
 
+Previously @ Hologram and TutorD.io
+
 **What I've built**
 
 - [Pip](https://github.com/chheangg/ycgsf-pip): an iPhone walking guide for blind people. Won Best Open-Source AI Project at Hacktoberfest Hack Day San Diego
