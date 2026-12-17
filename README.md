@@ -1,13 +1,11 @@
 ### 👋 Hey, I'm Evan
 
-Software engineer and CS student at UC San Diego. I love taking on complex problems, lately in AI/ML, infra, and DevOps.
+Software engineer and CS student at UC San Diego, into AI/ML, infra, and DevOps.
 
-**Building**
+**What I've built**
 
-- [Pip](https://github.com/chheangg/ycgsf-pip): a walking guide for blind people, on the iPhone they already own
-- Karas ERP ([frontend](https://github.com/Indraneers/karas-frontend), [backend](https://github.com/Indraneers/karas-backend)): POS, inventory, and sales for auto shops
-- [HackCC](https://github.com/HackCC-Official/spring2025): the site, accounts, and QR check-in behind a 200+ participant hackathon
-
-**Worked at** Hologram, TutorD.io, and [SalaTech](https://sala.co/)
+- [Pip](https://github.com/chheangg/ycgsf-pip): an iPhone walking guide for blind people. Won Best Open-Source AI Project at Hacktoberfest Hack Day San Diego
+- Karas ERP ([frontend](https://github.com/Indraneers/karas-frontend), [backend](https://github.com/Indraneers/karas-backend)): handles all invoicing for two auto shops in Cambodia
+- [HackCC](https://github.com/HackCC-Official/spring2026): website and QR check-in for a California community college hackathon
 
 [LinkedIn](https://linkedin.com/in/chheang)
